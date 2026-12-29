@@ -1,0 +1,20 @@
+xSocre_display_switchLowScore&teammate_evaluation_score_label_config
+	label_set9|10|11|12|13	score_set121|2|3|4|5|6|7|8345Record_rank_switch
+battle_evaluation_label_config
+show_pri
+	show_nameGood luck with ZonesShowType0
+begin_date2021-05-06 00:00:00begin_date_ts”Â™‰end_date2029-07-16 00:00:00end_date_ts”¨èÿAbundant Supplies”Â™‰”¨èÿI played really well0;1”Â™‰”¨èÿ Enemies were a perfect challenge”Â™‰”¨èÿSmooth connection”Â™‰”¨èÿNo cheating”Â™‰”¨èÿBad luck with Zones”Â™‰”¨èÿNot enough supplies”Â™‰”¨èÿI played very poorly”Â™‰”¨èÿ Enemies were much weaker than me”Â™‰”¨èÿ Enemies were much better than me”Â™‰”¨èÿChoppy connection”Â™‰”¨èÿHigh lag”Â™‰”¨èÿEncountered Cheating”Â™‰”¨èÿFrequent lag”Â™‰”¨èÿWell-balanced teams”Â™‰”¨èÿGood teamwork”Â™‰”¨èÿGood pacing”Â™‰”¨èÿSufficient Shop Tokens”Â™‰”¨èÿNot enough Shop Tokens”Â™‰”¨èÿMaxSelectBattleEvaluateLabel teammate_evaluation_label_config
+Team Player
+”¨èÿShow_in_Label_display
+”Â™‰Active Communicator”¨èÿ0
+”Â™‰	Lifesaver”¨èÿ0
+”Â™‰Supply Sharer”¨èÿ0
+”Â™‰Skilled Shooter”¨èÿ0
+”Â™‰Good Awareness”¨èÿ0
+”Â™‰Tactical Master”¨èÿ0
+”Â™‰Excellent Driver”¨èÿ0
+”Â™‰Harming Teammates”¨èÿ0	”Â™‰Verbal Abuse”¨èÿ0	”Â™‰Using Cheats”¨èÿ0	”Â™‰Griefer Teammates”¨èÿ0	”Â™‰Other Malicious Actions”¨èÿ0	”Â™‰Main_switch
+MaxSelectTeammateEvaluateLabelMinDisplayRecordRounds$battle_evaluation_score_label_config
+7|8|9|10|11|12|13|15|20A1|2|3|4|5|6|16|17|18|19	B
+BBattle_rank_switch
+TotalRecordRounds;
